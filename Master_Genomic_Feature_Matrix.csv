@@ -1,0 +1,6 @@
+sample_Id,CDS,tRNA,rRNA,misc_binding,source,regulatory,ncRNA,tmRNA,gene
+R50.gb.txt,2935,59,10,0,1,10,3,1,3008
+P10.gb.txt,3179,59,8,0,1,10,3,1,3250
+M48.gb.txt,3171,60,16,0,1,10,3,1,3251
+AR465.gb.txt,2740,60,19,0,1,0,0,0,2819
+V521.gb.txt,3114,60,16,10,1,0,3,1,3194
