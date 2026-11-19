@@ -3,24 +3,24 @@
 
 An automated computational biology pipeline designed to clean, parse, and profile multi-genome features from complex GenBank records, consolidating fragmented sequencing data into a standardized, publication-ready feature count matrix table.
 
-## 🧬 Scientific Abstract
+## Scientific Abstract
 In modern high-throughput genomics, raw annotated datasets are frequently isolated across diverse database structures with mismatched file extensions. This project presents an automated dry-lab pipeline that programmatically ingests multi-organism records, maps absolute feature sets, tracks functional attributes across varied strains, and mitigates missing feature anomalies via statistical zero-filling normalization. The workflow translates multi-file microbial datasets into a unified tabular expression layout optimized for immediate downstream exploratory data analysis, data science modeling, and cross-species comparative visualization frameworks.
 
-## 🔬 Dataset Profile
+##  Dataset Profile
 The structural foundation of this iteration relies on automated genomic feature calculations across five distinct reference pathogen genomes:
 *   **Target Strains Analyzed:** Strains `R50`, `P10`, `M48`, `AR465`, and `V521`.
 *   **Mapped Feature Keys:** Coding Sequences (`CDS`), Transfer RNA (`tRNA`), Ribosomal RNA (`rRNA`), Non-Coding RNA (`ncRNA`), Transfer-Messenger RNA (`tmRNA`), structural `gene` boundaries, `regulatory` segments, and `misc_binding` loci.
 
 The resulting analytical spreadsheet containing the absolute quantified parameters is saved locally in this repository as: `Master_Genomic_Feature_Matrix.csv`.
 
-## 🛠️ Technical Stack & Resource-Constrained Hardware Setup
+## Technical Stack & Resource-Constrained Hardware Setup
 Unlike typical desktop computer workflows, this infrastructure was engineered explicitly to handle full automated data processing scripts within a mobile Linux environment. This structure demonstrates high-efficiency code optimization under rigid local memory layouts:
 *   **Language Environment:** Python 3.x
 *   **Local Terminal Framework:** Local mobile Linux terminal terminal layer (Termux API integration).
 *   **Cloud Cloud Compute:** Google Colab Cloud Data Science Workspace (Remote RAM runtime allocation).
 *   **Core Libraries utilized:** `Biopython` (for object-oriented GenBank record feature coordinate extractions) and `Pandas` (for dataframe manipulations and deduplicated matrix generation).
 
-## 🚀 Pipeline Core Architecture & Logic Walkthrough
+##  Pipeline Core Architecture & Logic Walkthrough
 
 ### 1. Robust File Extension Normalization
 Web-browser downloads on mobile layouts frequently append corrupted dual-extensions (such as `.gb.txt`) to sequence files. The script utilizes a robust directory-wide layout scanning engine via Python’s `glob` library to safely target and ingest records without manual renaming bottlenecks:
@@ -59,7 +59,7 @@ matrix_dataframe = dataframe.loc[:, ~dataframe.columns.duplicated()]
 matrix_dataframe.to_csv("Master_Genomic_Feature_Matrix.csv", index=False)
 ```
 
-## 📊 Synthesized Master Count Matrix Preview
+##  Synthesized Master Count Matrix Preview
 The following structure shows the final normalized data output obtained directly by the execution of this script:
 
 | sample_Id | CDS | tRNA | rRNA | misc_binding | source | regulatory | ncRNA | tmRNA | gene |
